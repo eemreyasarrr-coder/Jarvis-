@@ -13,7 +13,8 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "18"
+          java-version: "9.9.8
+          "
       - uses: gradle/actions/setup-gradle@v4
       - name: Build debug APK
         run: gradle assembleDebug
